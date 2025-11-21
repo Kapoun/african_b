@@ -1,0 +1,47 @@
+<%- include("partials/header") %>
+
+<section class="donation-page">
+  <h1>Other Donations</h1>
+
+  <p class="intro">
+    Not everything fits in a box — and that’s the beauty of generosity.  
+    Whether it’s supplies, equipment, food items, or services, we welcome it all.
+  </p>
+
+  <div class="donation-box">
+    <h2>Tell Us About Your Donation</h2>
+
+    <form action="/other" method="POST">
+      <label>Donation Type</label>
+      <input type="text" name="item" placeholder="e.g. Food supplies, equipment, toys" required>
+
+      <label>Description</label>
+      <textarea name="description" placeholder="Describe the item(s)" rows="5" required></textarea>
+
+      <label>Estimated Value (optional)</label>
+      <input type="number" name="value" placeholder="Optional">
+
+      <label>Drop-off or Pick-up</label>
+      <select name="method" required>
+        <option value="">Choose option</option>
+        <option>Drop-off</option>
+        <option>Request Pick-up</option>
+      </select>
+
+      <button type="submit" class="submit-btn">Submit Donation</button>
+    </form>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,50 @@
+<%- include("partials/header") %>
+
+<section class="donation-page">
+  <h1>Donate Clothes</h1>
+
+  <p class="intro">
+    Your gently-used clothes can change someone’s story.  
+    Let’s spread warmth, one outfit at a time.
+  </p>
+
+  <div class="donation-box">
+    <h2>Clothing Details</h2>
+
+    <form action="/clothes" method="POST">
+      <label>Type of Clothing</label>
+      <input type="text" name="type" placeholder="e.g. Jackets, Shirts, Shoes" required>
+
+      <label>Condition</label>
+      <select name="condition" required>
+        <option value="">Select condition</option>
+        <option>New</option>
+        <option>Gently Used</option>
+        <option>Needs Minor Repair</option>
+      </select>
+
+      <label>Quantity</label>
+      <input type="number" name="quantity" placeholder="Number of items" required>
+
+      <label>Drop-off Location</label>
+      <input type="text" name="location" placeholder="Your nearest branch">
+
+      <button type="submit" class="submit-btn">Submit Donation</button>
+    </form>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

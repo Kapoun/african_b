@@ -17,6 +17,9 @@ const pool = new Pool({
   },
 });
 
+
+
+
 // === 🧭 __dirname Fix for ES Modules ===
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -25,6 +28,7 @@ const __dirname = path.dirname(__filename);
 app.use(express.static(path.join(__dirname, "public")));
 app.use(express.urlencoded({ extended: true }));
 app.set("view engine", "ejs");
+app.use(express.static("public"));
 
 // === 🛣️ Routes ===
 app.get("/", (req, res) => res.render("index"));
@@ -39,6 +43,12 @@ app.post("/contact", (req, res) => {
 
 app.get("/service", (req, res) => res.render("service"));
 app.get("/register", (req, res) => res.render("register"));
+app.get("/donation", (req, res) => res.render("donation"));
+
+
+app.get("/funds", (req, res) => res.render("funds"));
+app.get("/clothes", (req, res) => res.render("clothes"));
+app.get("/other", (req, res) => res.render("other"));
 
 app.post("/register", async (req, res) => {
   const { name, phone_number, branch } = req.body;
